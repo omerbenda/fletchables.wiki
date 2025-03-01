@@ -17,6 +17,12 @@
 ### Chorus Arrow
 ![Chorus Arrow](https://github.com/user-attachments/assets/806ea45a-a47f-442f-9def-9db7e2b32a67)
 
+### Water Arrow
+![Water Arrow](https://github.com/user-attachments/assets/a42ded42-c05f-4b29-a9aa-daba045fc0cc)
+
+### Lava Arrow
+![Lava Arrow](https://github.com/user-attachments/assets/2b48de6e-e25f-47f9-ba60-9d91408f77a8)
+
 # Crafting Recipes
 
 ### Jump TNT
