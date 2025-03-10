@@ -23,6 +23,12 @@
 ### Lava Arrow
 ![Lava Arrow](https://github.com/user-attachments/assets/2b48de6e-e25f-47f9-ba60-9d91408f77a8)
 
+### Web Arrow
+![Web Arrow](https://github.com/user-attachments/assets/7a85aa0d-e367-4727-95e7-41e41c6e9485)
+
+### Sub Arrow
+![Sub Arrow](https://github.com/user-attachments/assets/b1954cc6-dfeb-45b4-8856-49b4e56ded64)
+
 # Crafting Recipes
 
 ### Jump TNT
